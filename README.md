@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Andrew 👋
 
-<!--
-**andrewlee23023-maker/andrewlee23023-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bioengineering student at Penn building ML tools for biology and medicine.
 
-Here are some ideas to get you started:
+## Selected work
+- **[CheXLite](https://github.com/andrewlee23023-maker/CheXLite)**: offline, in-browser chest X-ray triage aid. AUROC 0.865 and 92.2% referral sensitivity on 200 CheXpert studies.
+- **[BioData-Copilot](https://github.com/andrewlee23023-maker/BioData-Copilot)**: plain-English questions about assay data, with an LLM that plans and Python that computes and verifies the statistics.
+- **Stanford RNA 3D Folding (Kaggle, top 9% of 1,600+ teams)**: extended Protenix on an NVIDIA A100 with local-alignment-first template search and gap-fill splicing.
+- **Kaggle Autonomous Agent Prediction (top 4% of 571 teams)**: multi-agent pipeline in Google ADK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python · PyTorch · SciPy · pandas · FastAPI · React · Git
+
+## Contact
+lee59@engineering.upenn.edu
